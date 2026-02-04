@@ -131,12 +131,6 @@ export function ValentineCard({ onAccept }: ValentineCardProps) {
         )}
       </div>
 
-      {/* Running away message */}
-      {isNoButtonEscaping && (
-        <p className="mt-6 text-rose-400 text-sm animate-pulse">
-          The button is running away from you!
-        </p>
-      )}
 
       {/* Floating No Button - Red, moves across entire screen */}
       {isNoButtonAbsolute && (
